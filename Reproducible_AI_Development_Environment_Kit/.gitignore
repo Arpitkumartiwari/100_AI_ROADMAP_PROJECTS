@@ -1,0 +1,10 @@
+aienv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.ipynb_checkpoints/
+data/raw/*
+!data/raw/.gitkeep
+*.pkl
+*.joblib
