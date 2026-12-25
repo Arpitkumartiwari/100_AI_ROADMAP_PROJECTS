@@ -1,0 +1,10 @@
+Command to create Folder / File Structure
+
+New-Item -ItemType Directory -Force artifacts, data\raw, data\processed, docs, src, tests; New-Item -ItemType File .env.example, .gitignore, README.md, requirements.txt, docs\DECISIONS.md, src\__init__.py, tests\__init__.py
+
+
+Command to check the complete file and folder structure
+
+Get-ChildItem -Recurse -Force | Select-Object FullName
+
+
